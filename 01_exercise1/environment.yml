@@ -1,0 +1,9 @@
+name: vc
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy
+  - matplotlib
+  - jupyterlab
+  - ipykernel
